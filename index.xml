@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Precision Psychiatry Wiki (public)</title>
+      <link>https://andraslorincznipg-ctrl.github.io/APEE</link>
+      <description>Last 10 notes on Precision Psychiatry Wiki (public)</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Tag Index</title>
+    <link>https://andraslorincznipg-ctrl.github.io/APEE/tags/</link>
+    <guid>https://andraslorincznipg-ctrl.github.io/APEE/tags/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 27 Nov 2026 18:55:40 GMT</pubDate>
+  </item><item>
+    <title>concepts</title>
+    <link>https://andraslorincznipg-ctrl.github.io/APEE/concepts/</link>
+    <guid>https://andraslorincznipg-ctrl.github.io/APEE/concepts/</guid>
+    <description><![CDATA[ Concepts (public) Dialogue and turn-taking features — concept · 2 source pages Federated knowledge sharing and privacy — concept · 3 source pages Linguistic features of spontaneous speech — concept · 8 source pages Narrative coherence (local and global) — concept · 3 source pages Non-verbal vocalisa... ]]></description>
+    <pubDate>Thu, 26 Nov 2026 23:00:00 GMT</pubDate>
+  </item><item>
+    <title>Perceived personality estimation (personality perception)</title>
+    <link>https://andraslorincznipg-ctrl.github.io/APEE/concepts/perceived-personality-estimation</link>
+    <guid>https://andraslorincznipg-ctrl.github.io/APEE/concepts/perceived-personality-estimation</guid>
+    <description><![CDATA[ Perceived personality estimation Definitions Personality recognition estimates self-reported traits. ]]></description>
+    <pubDate>Thu, 26 Nov 2026 23:00:00 GMT</pubDate>
+  </item><item>
+    <title>Silent and filled pauses</title>
+    <link>https://andraslorincznipg-ctrl.github.io/APEE/concepts/silent-and-filled-pauses</link>
+    <guid>https://andraslorincznipg-ctrl.github.io/APEE/concepts/silent-and-filled-pauses</guid>
+    <description><![CDATA[ Silent and filled pauses Definitions Silent pause: absence of speech not attributable to articulation. Filled pause: vocalisation such as “uhm”, “er”. ]]></description>
+    <pubDate>Thu, 26 Nov 2026 23:00:00 GMT</pubDate>
+  </item><item>
+    <title>Social robots in therapy</title>
+    <link>https://andraslorincznipg-ctrl.github.io/APEE/concepts/social-robots-in-therapy</link>
+    <guid>https://andraslorincznipg-ctrl.github.io/APEE/concepts/social-robots-in-therapy</guid>
+    <description><![CDATA[ Social robots in therapy Wizard-of-Oz control (therapist tele-operates the robot) dominates, because autonomous robots cannot yet adapt safely in real time. ]]></description>
+    <pubDate>Thu, 26 Nov 2026 23:00:00 GMT</pubDate>
+  </item><item>
+    <title>Temporal speech parameters</title>
+    <link>https://andraslorincznipg-ctrl.github.io/APEE/concepts/temporal-speech-parameters</link>
+    <guid>https://andraslorincznipg-ctrl.github.io/APEE/concepts/temporal-speech-parameters</guid>
+    <description><![CDATA[ Temporal speech parameters Time-based measures of speech: tempo, pauses and utterance length, computed from a time-aligned phone (or word) sequence. ]]></description>
+    <pubDate>Thu, 26 Nov 2026 23:00:00 GMT</pubDate>
+  </item><item>
+    <title>Alzheimer&#039;s disease (AD)</title>
+    <link>https://andraslorincznipg-ctrl.github.io/APEE/conditions/alzheimers-disease</link>
+    <guid>https://andraslorincznipg-ctrl.github.io/APEE/conditions/alzheimers-disease</guid>
+    <description><![CDATA[ Alzheimer’s disease (AD) Speech findings by source SourceLangnLevelFindingGosztolya 2019HU25 HC / 25 MCI / 25 mADE4HC vs mAD 86% (fusion); MCI vs mAD 80%Vincze 2020HUsame cohortE4pause ratio rises C → MCI → mAD; absolute pauses peak in MCIVincze 2022HUsame cohortE4statistical/syntactic features sepa... ]]></description>
+    <pubDate>Thu, 26 Nov 2026 23:00:00 GMT</pubDate>
+  </item><item>
+    <title>Autism spectrum disorder (ASD)</title>
+    <link>https://andraslorincznipg-ctrl.github.io/APEE/conditions/autism-spectrum-disorder</link>
+    <guid>https://andraslorincznipg-ctrl.github.io/APEE/conditions/autism-spectrum-disorder</guid>
+    <description><![CDATA[ Autism spectrum disorder (ASD) Findings by source SourceLangnLevelFindingBettencourt 2025FR6 childrenE4robot (active) increased social initiations in a social skills group; ADOS-2 improved over sessions in both conditionsDos Santos Melício 2025EN~29 ADOS-2 sessionsE4automatic request detection in th... ]]></description>
+    <pubDate>Thu, 26 Nov 2026 23:00:00 GMT</pubDate>
+  </item><item>
+    <title>Borderline personality disorder (BPD)</title>
+    <link>https://andraslorincznipg-ctrl.github.io/APEE/conditions/borderline-personality-disorder</link>
+    <guid>https://andraslorincznipg-ctrl.github.io/APEE/conditions/borderline-personality-disorder</guid>
+    <description><![CDATA[ Borderline personality disorder (BPD) Speech findings by source SourceLangn (BPD/HC)LevelFindingFelletár 2025HU33/31E4lower global (not local) coherence in picture tasks; slower speech and articulation; more silent and filled pauses; within BPD, faster speech ↔ lower global coherenceCooper 2022EN1 (... ]]></description>
+    <pubDate>Thu, 26 Nov 2026 23:00:00 GMT</pubDate>
+  </item><item>
+    <title>conditions</title>
+    <link>https://andraslorincznipg-ctrl.github.io/APEE/conditions/</link>
+    <guid>https://andraslorincznipg-ctrl.github.io/APEE/conditions/</guid>
+    <description><![CDATA[ Conditions (public) Alcohol use disorder / alcohol dependency syndrome — condition · 2 source pages Alzheimer’s disease (AD) — condition · 6 source pages Autism spectrum disorder (ASD) — condition · 2 source pages Bipolar disorder — condition · 3 source pages Borderline personality disorder (BPD) — ... ]]></description>
+    <pubDate>Thu, 26 Nov 2026 23:00:00 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
